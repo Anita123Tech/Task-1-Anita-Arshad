@@ -1,10 +1,4 @@
-/* ═══════════════════════════════════════
-       EXTERNAL STYLESHEET — Separation of Concerns
-       No inline styles. DRY Principle.
-       CSS classes only — no IDs for styling.
-    ═══════════════════════════════════════ */
-
-    /* ── Variables ── */
+   /* ── Variables ── */
     :root {
       --c-bg:        #f5f0e8;
       --c-paper:     #fdfaf4;
@@ -765,3 +759,205 @@
       margin-bottom: 1rem;
       border: 1px solid var(--c-border);
     }
+
+/* ===================================
+   RESPONSIVE DESIGN
+=================================== */
+
+/* Tablet */
+@media screen and (max-width: 992px){
+
+  .hero__inner,
+  .semantic__inner,
+  .checklist__inner,
+  .about__inner{
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .objectives__grid,
+  .principles__grid{
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .site-footer__inner{
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer__contact{
+    text-align: center;
+  }
+
+  .quality-gate{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .quality-gate__steps{
+    justify-content: center;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width:768px){
+
+  .container{
+    padding:0 1rem;
+  }
+
+  .site-header{
+    height:auto;
+    padding:1rem;
+    flex-direction:column;
+    gap:1rem;
+  }
+
+  .site-nav__list{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:0.8rem;
+  }
+
+  .hero{
+    padding:3rem 1rem;
+  }
+
+  .hero__inner{
+    grid-template-columns:1fr;
+  }
+
+  .hero__title{
+    text-align:center;
+    font-size:3rem;
+    line-height:1.1;
+  }
+
+  .hero__subtitle{
+    text-align:center;
+    max-width:100%;
+  }
+
+  .hero__cta-row{
+    justify-content:center;
+  }
+
+  .hero__blueprint{
+    width:100%;
+  }
+
+  .objectives,
+  .semantic,
+  .checklist-section,
+  .principles,
+  .about{
+    padding:3rem 1rem;
+  }
+
+  .objectives__grid,
+  .principles__grid{
+    grid-template-columns:1fr;
+  }
+
+  .semantic__inner,
+  .checklist__inner,
+  .about__inner{
+    grid-template-columns:1fr;
+  }
+
+  .section-img,
+  .about-img{
+    height:auto;
+  }
+
+  .card-img,
+  .principle-img{
+    height:auto;
+  }
+
+  .quality-gate{
+    padding:1.5rem;
+  }
+
+  .quality-gate__label{
+    font-size:1.2rem;
+  }
+
+  .quality-gate__steps{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .site-footer{
+    padding:2rem 1rem;
+  }
+
+  .site-footer__inner{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .footer__contact{
+    text-align:center;
+  }
+
+  .footer__bottom{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+
+/* Small Mobile */
+@media screen and (max-width:480px){
+
+  .site-header__logo{
+    font-size:1.2rem;
+  }
+
+  .hero__title{
+    font-size:2.2rem;
+  }
+
+  .section-title{
+    font-size:2rem;
+  }
+
+  .hero__cta-row{
+    flex-direction:column;
+    width:100%;
+  }
+
+  .btn{
+    width:100%;
+    justify-content:center;
+  }
+
+  .obj-card,
+  .principle-card,
+  .hero__blueprint,
+  .mandate-quote{
+    padding:1rem;
+  }
+
+  .site-nav__list{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .blueprint__row{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .blueprint__key{
+    min-width:auto;
+  }
+
+  .code-panel__body{
+    font-size:0.7rem;
+  }
+
+  .approved-stamp{
+    font-size:0.6rem;
+  }
+}
