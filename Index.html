@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DecodeLabs — Project 1</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;600&family=Epilogue:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ══════════════════════════════
+       HEADER (Semantic)
+  ══════════════════════════════ -->
+    <header class="site-header" role="banner">
+        <div class="site-header__logo">Decode<span>Labs</span></div>
+
+        <!-- NAV landmark -->
+        <nav class="site-nav" aria-label="Primary navigation">
+            <ul class="site-nav__list" role="list">
+                <li><a class="site-nav__link" href="#objectives">Objectives</a></li>
+                <li><a class="site-nav__link" href="#semantic">Semantic HTML</a></li>
+                <li><a class="site-nav__link" href="#checklist">Checklist</a></li>
+                <li><a class="site-nav__link" href="#principles">Principles</a></li>
+                <li><a class="site-nav__link" href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ══════════════════════════════
+       MAIN CONTENT landmark
+  ══════════════════════════════ -->
+    <main id="main-content">
+
+        <!-- ── HERO ── -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero__inner">
+                <div>
+                    <p class="hero__tag">Batch 2026 · Phase I · Internal Engineering Track</p>
+
+                    <!-- ONE h1 per page -->
+                    <h1 class="hero__title" id="hero-heading">
+                        Static<br>
+                        <span class="hero__title-accent">Webpage</span><br>
+                        Design
+                    </h1>
+                    <p class="hero__subtitle">
+                        Master the fundamental relationship between content and style. Structure first. Code second. No
+                        div soup — only semantic integrity.
+                    </p>
+                    <div class="hero__cta-row">
+                        <a href="#checklist" class="btn btn--primary">View Checklist →</a>
+                        <a href="#semantic" class="btn btn--outline">Semantic Guide</a>
+                    </div>
+                </div>
+
+                <!-- Blueprint spec card — images section -->
+                <div class="hero__blueprint" role="complementary" aria-label="Project specifications">
+                    <div class="blueprint__header">
+                        <span>Project Spec — Rev 3.0</span>
+                        <span>IA Blueprint</span>
+                    </div>
+
+                    <!-- Placeholder image representing a browser mockup -->
+                    <figure>
+                        <svg class="img-placeholder" viewBox="0 0 340 180" xmlns="http://www.w3.org/2000/svg" role="img"
+                            aria-label="Browser wireframe mockup showing header, hero, content grid and footer">
+                            <rect width="340" height="180" fill="#f0eee8" />
+                            <!-- Browser chrome -->
+                            <rect x="8" y="8" width="324" height="164" rx="4" fill="#fff" stroke="#c5bfb4"
+                                stroke-width="1" />
+                            <rect x="8" y="8" width="324" height="22" rx="4" fill="#e8e2d8" />
+                            <circle cx="20" cy="19" r="4" fill="#ff5f57" />
+                            <circle cx="33" cy="19" r="4" fill="#febc2e" />
+                            <circle cx="46" cy="19" r="4" fill="#28c840" />
+                            <rect x="58" y="13" width="220" height="12" rx="6" fill="#d4cfc8" />
+                            <!-- Header bar -->
+                            <rect x="8" y="30" width="324" height="20" fill="#1d4e89" />
+                            <rect x="14" y="35" width="40" height="10" rx="2" fill="#e85d04" opacity="0.8" />
+                            <rect x="220" y="35" width="20" height="10" rx="2" fill="rgba(255,255,255,0.3)" />
+                            <rect x="245" y="35" width="20" height="10" rx="2" fill="rgba(255,255,255,0.3)" />
+                            <rect x="270" y="35" width="20" height="10" rx="2" fill="rgba(255,255,255,0.3)" />
+                            <rect x="295" y="35" width="28" height="10" rx="2" fill="rgba(255,255,255,0.3)" />
+                            <!-- Hero -->
+                            <rect x="14" y="56" width="180" height="50" rx="3" fill="#edeae4" />
+                            <rect x="14" y="58" width="80" height="10" rx="2" fill="#1d4e89" opacity="0.4" />
+                            <rect x="14" y="72" width="60" height="7" rx="2" fill="#1d4e89" opacity="0.2" />
+                            <rect x="14" y="82" width="55" height="7" rx="2" fill="#1d4e89" opacity="0.2" />
+                            <rect x="14" y="94" width="40" height="10" rx="2" fill="#e85d04" opacity="0.7" />
+                            <rect x="202" y="56" width="122" height="50" rx="3" fill="#d4e4f5" />
+                            <!-- Content grid -->
+                            <rect x="14" y="112" width="96" height="36" rx="3" fill="#edeae4" />
+                            <rect x="118" y="112" width="96" height="36" rx="3" fill="#edeae4" />
+                            <rect x="222" y="112" width="102" height="36" rx="3" fill="#edeae4" />
+                            <rect x="16" y="116" width="60" height="8" rx="2" fill="#c5bfb4" />
+                            <rect x="16" y="128" width="50" height="6" rx="2" fill="#c5bfb4" />
+                            <rect x="16" y="137" width="35" height="8" rx="2" fill="#e85d04" opacity="0.5" />
+                            <rect x="120" y="116" width="60" height="8" rx="2" fill="#c5bfb4" />
+                            <rect x="120" y="128" width="50" height="6" rx="2" fill="#c5bfb4" />
+                            <rect x="120" y="137" width="35" height="8" rx="2" fill="#e85d04" opacity="0.5" />
+                            <rect x="224" y="116" width="60" height="8" rx="2" fill="#c5bfb4" />
+                            <rect x="224" y="128" width="50" height="6" rx="2" fill="#c5bfb4" />
+                            <rect x="224" y="137" width="35" height="8" rx="2" fill="#e85d04" opacity="0.5" />
+                            <!-- Footer -->
+                            <rect x="8" y="154" width="324" height="18" rx="2" fill="#1a1209" />
+                            <rect x="14" y="158" width="50" height="8" rx="2" fill="rgba(232,93,4,0.6)" />
+                            <rect x="250" y="158" width="70" height="8" rx="2" fill="rgba(255,255,255,0.2)" />
+                        </svg>
+                        <figcaption
+                            style="font-family:var(--font-mono);font-size:0.62rem;color:var(--c-muted);margin-top:0.5rem;text-align:center;">
+                            Fig 1 — Semantic Layout Blueprint · Header → Main → Footer
+                        </figcaption>
+                    </figure>
+
+                    <div class="blueprint__divider"></div>
+                    <div class="blueprint__row">
+                        <span class="blueprint__key">GOAL:</span>
+                        <span class="blueprint__val">Static Webpage — HTML + CSS</span>
+                    </div>
+                    <div class="blueprint__row">
+                        <span class="blueprint__key">SKILL:</span>
+                        <span class="blueprint__val">Semantic Integrity</span>
+                    </div>
+                    <div class="blueprint__row">
+                        <span class="blueprint__key">PHASE:</span>
+                        <span class="blueprint__val">Structural Foundation</span>
+                    </div>
+                    <div class="approved-stamp">✓ Approved</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── OBJECTIVES ── -->
+        <section class="objectives" id="objectives" aria-labelledby="obj-heading">
+            <div class="container">
+                <div class="objectives__header">
+                    <span class="section-label">// Project Requirements</span>
+                    <h2 class="section-title" id="obj-heading">Key Requirements</h2>
+                    <p class="section-sub">Everything that must be present before the project passes the Quality Gate.
+                    </p>
+                </div>
+
+                <!-- CSS Grid — Macro layout -->
+                <div class="objectives__grid" role="list">
+                    <article class="obj-card" role="listitem">
+                        <img class="card-img" src="card image 1.avif" alt="HTML semantic structure" width="600" height="320">
+                        <div class="obj-card__number">01</div>
+                        <h3 class="obj-card__title">Proper HTML Structure</h3>
+                        <p class="obj-card__desc">Use semantic landmarks: <code>&lt;header&gt;</code>,
+                            <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>,
+                            <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code>. Zero div soup. Explicit meaning for
+                            browsers and screen readers.</p>
+                        <span class="obj-card__tag">Semantic HTML</span>
+                    </article>
+
+                    <article class="obj-card" role="listitem">
+                        <img class="card-img" src="card image 2.avif" alt="Web design wireframe layout with headings and image placeholders on a desk" width="600" height="320">
+                        <div class="obj-card__number">02</div>
+                        <h3 class="obj-card__title">Headings, Sections &amp; Images</h3>
+                        <p class="obj-card__desc">One <code>&lt;h1&gt;</code> per page (the Zero Point). Headings are
+                            structural keywords — never skip levels. All images must have <code>alt</code> text and
+                            explicit <code>width</code>/<code>height</code> to prevent layout shift (CLS).</p>
+                        <span class="obj-card__tag">Document Outline</span>
+                    </article>
+
+                    <article class="obj-card" role="listitem">
+                        <img class="card-img" src="card image 3.avif" alt="Clean CSS code on a dark background showing well-structured stylesheet" width="600" height="320">
+                        <div class="obj-card__number">03</div>
+                        <h3 class="obj-card__title">Clean &amp; Readable Layout</h3>
+                        <p class="obj-card__desc">CSS Grid for macro page structure. Flexbox for micro component
+                            alignment. External stylesheet only — no inline styles. DRY principle: one class defined
+                            once, reused everywhere.</p>
+                        <span class="obj-card__tag">CSS Architecture</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── SEMANTIC HTML ── -->
+        <section class="semantic" id="semantic" aria-labelledby="semantic-heading">
+            <div class="container">
+                <div class="semantic__inner">
+                    <div>
+                        <span class="section-label">// The Skeleton</span>
+                        <h2 class="section-title" id="semantic-heading">Semantic DOM</h2>
+                        <figure style="margin-bottom:1.5rem;">
+                            <img class="section-img"
+                                src="symentic DOM.avif"
+                                alt="Developer working on laptop with HTML and CSS code visible on screen" width="800"
+                                height="520">
+                            <figcaption
+                                style="font-family:var(--font-mono);font-size:0.6rem;color:var(--c-muted);margin-top:0.4rem;">
+                                Fig 3 — Structure before code: Information Architecture in practice
+                            </figcaption>
+                        </figure>
+                        <p class="section-sub" style="margin-bottom:2rem;">
+                            Semantic tags describe content explicitly to browsers and screen readers — transforming a
+                            meaningless "div soup" into a machine-readable, accessible document.
+                        </p>
+
+                        <!-- Heading hierarchy -->
+                        <h3
+                            style="font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--c-blue);margin-bottom:0.75rem;">
+                            Document Outline Hierarchy</h3>
+                        <div class="heading-hierarchy" role="list" aria-label="Heading hierarchy levels">
+                            <div class="h-row" role="listitem"><span class="h-tag">h1</span>
+                                <div class="h-bar h-bar--1"></div>
+                            </div>
+                            <div class="h-row" role="listitem"><span class="h-tag">h2</span>
+                                <div class="h-bar h-bar--2"></div>
+                            </div>
+                            <div class="h-row" role="listitem"><span class="h-tag">h3</span>
+                                <div class="h-bar h-bar--3"></div>
+                            </div>
+                            <div class="h-row" role="listitem"><span class="h-tag">h4</span>
+                                <div class="h-bar h-bar--4"></div>
+                            </div>
+                        </div>
+                        <p class="h-note"><strong>Warning:</strong> Never skip heading levels (e.g. h2 → h4). Screen
+                            readers navigate via heading jumps.</p>
+                    </div>
+
+                    <div>
+                        <!-- DOM tree diagram -->
+                        <div class="semantic__diagram" aria-label="Semantic DOM tree structure">
+                            <p class="dom-label">Good: Semantic DOM</p>
+                            <div class="dom-tree">
+                                <div class="dom-node dom-node--header">&lt;header&gt;</div>
+                                <div class="dom-node dom-node--nav">&lt;nav&gt;</div>
+                                <div class="dom-node dom-node--main">&lt;main&gt;</div>
+                                <div class="dom-node dom-node--article">&lt;article&gt;</div>
+                                <div class="dom-node dom-node--aside">&lt;aside&gt;</div>
+                                <div class="dom-node dom-node--section">&lt;section&gt;</div>
+                                <div class="dom-node dom-node--footer">&lt;footer&gt;</div>
+                            </div>
+                            <p class="dom-label" style="margin-top:1rem;">Structure · Explicit Meaning · Accessible ✓
+                            </p>
+                        </div>
+
+                        <!-- SVG illustration: before/after semantic -->
+                        <figure style="margin-top:1.5rem;">
+                            <svg class="img-placeholder" viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg"
+                                role="img" aria-label="Comparison between div soup (bad) and semantic DOM (good)">
+                                <rect width="320" height="120" fill="#fdfaf4" />
+                                <!-- Bad side -->
+                                <rect x="8" y="8" width="140" height="104" rx="4" fill="#fff0ee" stroke="#e85d04"
+                                    stroke-width="1" stroke-dasharray="4 2" />
+                                <text x="78" y="22" font-family="monospace" font-size="8" fill="#e85d04"
+                                    text-anchor="middle" font-weight="bold">BAD: DIV SOUP</text>
+                                <rect x="14" y="28" width="128" height="16" rx="2" fill="#ffd5cc" /><text x="78" y="39"
+                                    font-family="monospace" font-size="7" fill="#6b2e00" text-anchor="middle">&lt;div
+                                    id="nav"&gt;</text>
+                                <rect x="14" y="50" width="90" height="16" rx="2" fill="#ffd5cc" /><text x="59" y="61"
+                                    font-family="monospace" font-size="7" fill="#6b2e00" text-anchor="middle">&lt;div
+                                    class="main"&gt;</text>
+                                <rect x="108" y="50" width="34" height="16" rx="2" fill="#ffd5cc" /><text x="125" y="61"
+                                    font-family="monospace" font-size="7" fill="#6b2e00"
+                                    text-anchor="middle">&lt;div&gt;</text>
+                                <rect x="108" y="70" width="34" height="16" rx="2" fill="#ffd5cc" /><text x="125" y="81"
+                                    font-family="monospace" font-size="7" fill="#6b2e00"
+                                    text-anchor="middle">&lt;div&gt;</text>
+                                <rect x="14" y="90" width="128" height="16" rx="2" fill="#ffd5cc" /><text x="78" y="101"
+                                    font-family="monospace" font-size="7" fill="#6b2e00" text-anchor="middle">&lt;div
+                                    class="footer"&gt;</text>
+                                <!-- Good side -->
+                                <rect x="172" y="8" width="140" height="104" rx="4" fill="#eef4fb" stroke="#1d4e89"
+                                    stroke-width="1.5" />
+                                <text x="242" y="22" font-family="monospace" font-size="8" fill="#1d4e89"
+                                    text-anchor="middle" font-weight="bold">GOOD: SEMANTIC</text>
+                                <rect x="178" y="28" width="128" height="16" rx="2" fill="#b8d4f0" /><text x="242"
+                                    y="39" font-family="monospace" font-size="7" fill="#0c2a50"
+                                    text-anchor="middle">&lt;header&gt;</text>
+                                <rect x="178" y="50" width="90" height="16" rx="2" fill="#b8d4f0" /><text x="223" y="61"
+                                    font-family="monospace" font-size="7" fill="#0c2a50"
+                                    text-anchor="middle">&lt;main&gt;</text>
+                                <rect x="272" y="50" width="34" height="16" rx="2" fill="#dce8f7" /><text x="289" y="61"
+                                    font-family="monospace" font-size="7" fill="#0c2a50"
+                                    text-anchor="middle">&lt;aside&gt;</text>
+                                <rect x="272" y="70" width="34" height="16" rx="2" fill="#dce8f7" /><text x="289" y="81"
+                                    font-family="monospace" font-size="7" fill="#0c2a50"
+                                    text-anchor="middle">&lt;nav&gt;</text>
+                                <rect x="178" y="90" width="128" height="16" rx="2" fill="#b8d4f0" /><text x="242"
+                                    y="101" font-family="monospace" font-size="7" fill="#0c2a50"
+                                    text-anchor="middle">&lt;footer&gt;</text>
+                            </svg>
+                            <figcaption
+                                style="font-family:var(--font-mono);font-size:0.6rem;color:var(--c-muted);margin-top:0.5rem;text-align:center;">
+                                Fig 2 — Transformation: From Generic Containers to Semantic DOM
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CHECKLIST ── -->
+        <section class="checklist-section" id="checklist" aria-labelledby="checklist-heading">
+            <div class="container">
+                <span class="section-label">// Flight Checklist</span>
+                <h2 class="section-title" id="checklist-heading">Project 1: Requirements</h2>
+                <p class="section-sub">Code does not ship until it passes the inspection. All six gates must be open.
+                </p>
+
+                <div class="checklist__inner">
+                    <ul class="checklist__list" role="list" aria-label="Project 1 requirements checklist">
+                        <li class="checklist__item" role="listitem">
+                            <div class="checklist__icon" aria-hidden="true">✓</div>
+                            <div>
+                                <p class="checklist__key">IA: Information Architecture</p>
+                                <p class="checklist__desc">Logical sitemap defined first. Structure before code.</p>
+                            </div>
+                        </li>
+                        <li class="checklist__item" role="listitem">
+                            <div class="checklist__icon" aria-hidden="true">✓</div>
+                            <div>
+                                <p class="checklist__key">HTML: Semantic Tags</p>
+                                <p class="checklist__desc"><code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>,
+                                    <code>&lt;footer&gt;</code>. One <code>&lt;h1&gt;</code> only.</p>
+                            </div>
+                        </li>
+                        <li class="checklist__item" role="listitem">
+                            <div class="checklist__icon" aria-hidden="true">✓</div>
+                            <div>
+                                <p class="checklist__key">CSS: External Files Only</p>
+                                <p class="checklist__desc">DRY principle. No inline styles. No IDs for styling.</p>
+                            </div>
+                        </li>
+                        <li class="checklist__item" role="listitem">
+                            <div class="checklist__icon" aria-hidden="true">✓</div>
+                            <div>
+                                <p class="checklist__key">Layout: Grid + Flexbox</p>
+                                <p class="checklist__desc">Grid for macro page structure. Flexbox for micro components.
+                                </p>
+                            </div>
+                        </li>
+                        <li class="checklist__item" role="listitem">
+                            <div class="checklist__icon" aria-hidden="true">✓</div>
+                            <div>
+                                <p class="checklist__key">Assets: Explicit Dimensions</p>
+                                <p class="checklist__desc">All images have width, height, and alt text. Prevents CLS.
+                                </p>
+                            </div>
+                        </li>
+                        <li class="checklist__item" role="listitem">
+                            <div class="checklist__icon" aria-hidden="true">✓</div>
+                            <div>
+                                <p class="checklist__key">Validation: W3C + Lighthouse</p>
+                                <p class="checklist__desc">Zero errors allowed. Pass W3C Validator and Lighthouse Audit.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <!-- Code example panel -->
+                    <div class="code-panel" aria-label="HTML and CSS code example">
+                        <div class="code-panel__bar">
+                            <div class="code-panel__dot code-panel__dot--red"></div>
+                            <div class="code-panel__dot code-panel__dot--yellow"></div>
+                            <div class="code-panel__dot code-panel__dot--green"></div>
+                            <span class="code-panel__filename">index.html + style.css</span>
+                        </div>
+                        <div class="code-panel__body">
+                            <span class="t-cm">&lt;!-- Semantic HTML Structure --&gt;</span>
+                            <span class="t-tag">&lt;header&gt;</span>
+                            <span class="t-tag">&lt;nav</span> <span class="t-attr">aria-label</span>=<span
+                                class="t-val">"primary"</span><span class="t-tag">&gt;</span>...<span
+                                class="t-tag">&lt;/nav&gt;</span>
+                            <span class="t-tag">&lt;/header&gt;</span>
+
+                            <span class="t-tag">&lt;main&gt;</span>
+                            <span class="t-tag">&lt;article&gt;</span>
+                            <span class="t-tag">&lt;h1&gt;</span>Page Title<span class="t-tag">&lt;/h1&gt;</span> <span
+                                class="t-cm">&lt;!-- ONE only --&gt;</span>
+                            <span class="t-tag">&lt;section&gt;</span>
+                            <span class="t-tag">&lt;h2&gt;</span>Major Section<span class="t-tag">&lt;/h2&gt;</span>
+                            <span class="t-tag">&lt;img</span>
+                            <span class="t-attr">src</span>=<span class="t-val">"photo.webp"</span>
+                            <span class="t-attr">alt</span>=<span class="t-val">"Description of image"</span>
+                            <span class="t-attr">width</span>=<span class="t-val">"800"</span> <span
+                                class="t-attr">height</span>=<span class="t-val">"600"</span>
+                            <span class="t-tag">/&gt;</span>
+                            <span class="t-tag">&lt;/section&gt;</span>
+                            <span class="t-tag">&lt;/article&gt;</span>
+                            <span class="t-tag">&lt;/main&gt;</span>
+
+                            <span class="t-tag">&lt;footer&gt;</span>...<span class="t-tag">&lt;/footer&gt;</span>
+
+                            <span class="t-cm">/* style.css — DRY Principle */</span>
+                            <span class="t-sel">.btn</span> { <span class="t-prop">padding</span>: <span
+                                class="t-num">1rem</span>; <span class="t-prop">border-radius</span>: <span
+                                class="t-num">4px</span>; }
+                            <span class="t-sel">.btn--primary</span> { <span class="t-prop">background</span>:
+                            var(--c-orange); }
+                            <span class="t-sel">.btn--outline</span> { <span class="t-prop">border</span>: <span
+                                class="t-num">2px</span> solid var(--c-blue); }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── PRINCIPLES ── -->
+        <section class="principles" id="principles" aria-labelledby="principles-heading">
+            <div class="container">
+                <span class="section-label">// Engineering Principles</span>
+                <h2 class="section-title" id="principles-heading">The Laws of Clean CSS</h2>
+                <p class="section-sub">These aren't suggestions. They are professional standards every frontend
+                    developer follows.</p>
+
+                <!-- CSS Grid — 3 column -->
+                <div class="principles__grid" role="list">
+                    <article class="principle-card" role="listitem">
+                        <img class="principle-img"
+                            src="principle image 1.avif"
+                            alt="Layers of HTML structure and CSS styling separated cleanly" width="600" height="260">
+                        <div class="principle-card__icon" aria-hidden="true">⚖️</div>
+                        <p class="principle-card__title">Separation of Concerns</p>
+                        <h3 class="principle-card__law">HTML = Structure.<br>CSS = Appearance.</h3>
+                        <p class="principle-card__desc">HTML holds content and meaning. CSS controls how it looks. Never
+                            mix the two. One copy of each is easier to maintain than scattered inline styles.</p>
+                    </article>
+
+                    <article class="principle-card" role="listitem">
+                        <img class="principle-img"
+                            src="principle image 2.avif"
+                            alt="Modular component design showing reusable CSS button components" width="600"
+                            height="260">
+                        <div class="principle-card__icon" aria-hidden="true">🔁</div>
+                        <p class="principle-card__title">DRY Principle</p>
+                        <h3 class="principle-card__law">Don't Repeat<br>Yourself.</h3>
+                        <p class="principle-card__desc">A component defined once, used everywhere. BEM methodology:
+                            <code>.button</code> as base, <code>.button--primary</code> as modifier. Fractal scale — one
+                            change updates the whole system.</p>
+                    </article>
+
+                    <article class="principle-card" role="listitem">
+                        <img class="principle-img"
+                            src="principle image 3.avif"
+                            alt="Person using assistive technology to browse an accessible website" width="600"
+                            height="260">
+                        <div class="principle-card__icon" aria-hidden="true">♿</div>
+                        <p class="principle-card__title">A11Y Standards</p>
+                        <h3 class="principle-card__law">Accessibility<br>is Non-Negotiable.</h3>
+                        <p class="principle-card__desc">Alt text on every image. Contrast ratio above 4.5:1. Accessible
+                            labels on all form inputs. The web must be perceivable by all users and assistive
+                            technologies.</p>
+                    </article>
+                </div>
+
+                <!-- Quality Gate bar -->
+                <div class="quality-gate" role="region" aria-label="Quality gate requirements">
+                    <div>
+                        <p class="quality-gate__label">THE QUALITY <span>GATE</span></p>
+                        <p
+                            style="font-family:var(--font-mono);font-size:0.65rem;color:rgba(255,255,255,0.4);margin-top:0.2rem;">
+                            Code does not ship until it passes inspection.</p>
+                    </div>
+                    <div class="quality-gate__steps" role="list">
+                        <div class="gate-step" role="listitem">
+                            <div class="gate-step__num">1</div>
+                            <span class="gate-step__text">W3C Validation — Zero errors</span>
+                        </div>
+                        <div class="gate-step" role="listitem">
+                            <div class="gate-step__num">2</div>
+                            <span class="gate-step__text">Semantic Audit — nav, main landmarks</span>
+                        </div>
+                        <div class="gate-step" role="listitem">
+                            <div class="gate-step__num">3</div>
+                            <span class="gate-step__text">Visual Regression — Pixel-perfect match</span>
+                        </div>
+                    </div>
+                    <span class="approved-stamp" style="border-color:#fff;color:#fff;">✓ Production Ready</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── ABOUT / CONCLUSION — uses <article> ── -->
+        <article class="about" id="about" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="about__inner">
+                    <div class="about__text">
+                        <span class="section-label">// Conclusion</span>
+                        <h2 class="section-title" id="about-heading">The Architect's Mandate</h2>
+                        <p>
+                            <strong>The frontend is the only part of the system the world will ever see.</strong> Build
+                            it with integrity — not just to complete the checklist, but because clean structure is what
+                            separates juniors from professionals.
+                        </p>
+                        <p>
+                            Experiment with Google Fonts, explore CSS Box Model properties, and treat every alignment
+                            issue as a learning opportunity. Every project you submit at DecodeLabs becomes a real-world
+                            portfolio piece that future employers will evaluate.
+                        </p>
+                        <p>
+                            Your journey to becoming a professional developer begins right here, right now — with the
+                            very first semantic tag you open today.
+                        </p>
+                        <div style="margin-top:1.75rem;display:flex;gap:1rem;flex-wrap:wrap;">
+                            <a href="#checklist" class="btn btn--primary">Start Building →</a>
+                        </div>
+                    </div>
+
+                    <blockquote class="mandate-quote">
+                        <figure>
+                            <img class="about-img"
+                                src="about image.avif"
+                                alt="Frontend developer writing clean HTML code on a monitor in a professional environment"
+                                width="800" height="640">
+                            <figcaption
+                                style="font-family:var(--font-mono);font-size:0.6rem;color:var(--c-muted);margin-top:0.5rem;">
+                                Fig 4 — The frontend is the only part of the system the world will ever see.
+                            </figcaption>
+                        </figure>
+                        <p class="mandate-quote__text" style="margin-top:1.25rem;">"Build it well, for the frontend is
+                            the only part of the system the world will ever see."</p>
+                        <cite class="mandate-quote__source">DecodeLabs · Engineering Foundations · Batch 2026</cite>
+                    </blockquote>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- ══════════════════════════════
+       FOOTER — Semantic <footer>
+  ══════════════════════════════ -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="site-footer__inner">
+            <div>
+                <p class="footer__logo">Decode<span>Labs</span></p>
+                <p class="footer__tagline">Industrial Training Kit · Batch 2026</p>
+            </div>
+            <nav aria-label="Footer navigation">
+                <div class="footer__links">
+                    <a class="footer__link" href="#objectives">Objectives</a>
+                    <a class="footer__link" href="#semantic">Semantic HTML</a>
+                    <a class="footer__link" href="#checklist">Checklist</a>
+                    <a class="footer__link" href="#principles">Principles</a>
+                    <a class="footer__link" href="#about">About</a>
+                </div>
+            </nav>
+            <address class="footer__contact" style="font-style:normal;">
+                <p class="footer__contact-item"><span>📞</span> +91 89330 06408</p>
+                <p class="footer__contact-item"><span>✉</span> decodelabs.tech@gmail.com</p>
+                <p class="footer__contact-item"><span>🌐</span> www.decodelabs.tech</p>
+                <p class="footer__contact-item"><span>📍</span> Greater Lucknow, India</p>
+            </address>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__copy">© 2026 DecodeLabs · Project 1: Static Webpage Design · Internal Engineering Track
+                Phase I</p>
+            <span class="approved-stamp" style="border-color:rgba(255,255,255,0.2);color:rgba(255,255,255,0.3);">Rev 3.0
+                · IA Blueprint</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>
